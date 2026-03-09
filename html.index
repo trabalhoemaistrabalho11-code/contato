@@ -8,7 +8,56 @@
 
 <title>Augusto Corretora de Seguros</title>
 
-<link rel="stylesheet" href="style.css">
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#1e3a8a;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#333;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+section{
+max-width:900px;
+margin:auto;
+padding:40px 20px;
+background:white;
+margin-top:20px;
+border-radius:6px;
+}
+
+h2{
+color:#1e3a8a;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+
+</style>
 
 </head>
 
@@ -18,26 +67,28 @@
 
 <h1>Augusto Corretora de Seguros</h1>
 
+<p>Proteção e tranquilidade para você</p>
+
+</header>
+
 <nav>
+
 <a href="#inicio">Início</a>
 <a href="#sobre">Sobre</a>
 <a href="#seguros">Seguros</a>
 <a href="#empresa">Empresa</a>
-<a href="#contato">Contato</a>
+
 </nav>
 
-</header>
+<section id="inicio">
 
-<section id="inicio" class="hero">
-
-<h2>Proteção e tranquilidade para você</h2>
+<h2>Bem-vindo</h2>
 
 <p>
-A Augusto Corretora oferece orientação especializada para ajudar você
-a encontrar o seguro ideal para sua vida, família ou empresa.
+A Augusto Corretora de Seguros oferece orientação especializada
+para ajudar clientes a encontrar as melhores soluções em seguros
+para proteção pessoal, familiar e empresarial.
 </p>
-
-<a class="btn" href="#contato">Fale conosco</a>
 
 </section>
 
@@ -46,15 +97,13 @@ a encontrar o seguro ideal para sua vida, família ou empresa.
 <h2>Sobre a Corretora</h2>
 
 <p>
-A Augusto Corretora de Seguros atua oferecendo consultoria e
-intermediação na contratação de seguros, sempre buscando as melhores
-opções disponíveis no mercado.
+Trabalhamos com intermediação de seguros e consultoria para
+ajudar clientes a escolher coberturas adequadas às suas necessidades.
 </p>
 
 <p>
-Nosso objetivo é orientar nossos clientes com transparência e
-profissionalismo, ajudando na escolha das coberturas mais adequadas
-para cada necessidade.
+Nosso compromisso é oferecer atendimento com transparência,
+responsabilidade e profissionalismo.
 </p>
 
 </section>
@@ -63,29 +112,17 @@ para cada necessidade.
 
 <h2>Tipos de Seguros</h2>
 
-<div class="cards">
+<ul>
 
-<div class="card">
-<h3>Seguro Auto</h3>
-<p>Proteção para veículos contra diversos tipos de imprevistos.</p>
-</div>
+<li>Seguro Auto</li>
 
-<div class="card">
-<h3>Seguro Residencial</h3>
-<p>Coberturas para proteger sua casa e seu patrimônio.</p>
-</div>
+<li>Seguro Residencial</li>
 
-<div class="card">
-<h3>Seguro Empresarial</h3>
-<p>Proteção para empresas e atividades comerciais.</p>
-</div>
+<li>Seguro Empresarial</li>
 
-<div class="card">
-<h3>Seguro de Vida</h3>
-<p>Segurança financeira para você e sua família.</p>
-</div>
+<li>Seguro de Vida</li>
 
-</div>
+</ul>
 
 </section>
 
@@ -100,34 +137,23 @@ para cada necessidade.
 <p><strong>Endereço:</strong></p>
 
 <p>
+
 Rua Almirante Barroso, 1783<br>
 Sala 02<br>
 Casa Preta<br>
 Ji-Paraná - RO<br>
 CEP: 76907-614<br>
 Brasil
+
 </p>
-
-</section>
-
-<section id="contato">
-
-<h2>Contato</h2>
-
-<p>Email: contato@augustocorretora.com</p>
-
-<p>Telefone: (69) 0000-0000</p>
-
-<p>Cidade: Ji-Paraná - RO</p>
 
 </section>
 
 <footer>
 
-<p>
-AUGUSTO CORRETORA DE SEGUROS LTDA<br>
-CNPJ: 47.810.363/0001-56
-</p>
+<p>AUGUSTO CORRETORA DE SEGUROS LTDA</p>
+
+<p>CNPJ: 47.810.363/0001-56</p>
 
 <p>
 Rua Almirante Barroso, 1783 - Sala 02<br>
@@ -135,17 +161,10 @@ Casa Preta - Ji-Paraná - RO<br>
 CEP: 76907-614
 </p>
 
-<p>
-Este site possui caráter institucional e informativo.
-</p>
-
-<p>© 2026 Augusto Corretora de Seguros</p>
+<p>© 2026 Todos os direitos reservados</p>
 
 </footer>
 
-<a href="#" class="whatsapp">WhatsApp</a>
-
-<script src="script.js"></script>
-
 </body>
+
 </html>
